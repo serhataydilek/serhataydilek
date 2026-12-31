@@ -1,23 +1,53 @@
-<div align="center"><img src="assets/stats.svg" width="620" alt="Contribution overview"/></div>
+<img src="assets/header.svg" width="100%" alt="Serhat, built from white blocks with five coloured pipes threading through the letters. Construction software, and AI training at micro1.">
 
-<img src="assets/hd-about.svg" width="620" alt="about"/>
-<div align="center"><img src="assets/about.svg" width="620" alt="About Serhat"/></div>
+I'm Serhat. I build software for construction: routing pipes through 3D building models, preparing drone footage for 3D reconstruction, and reading project schedules. I'm also an AI trainer at [micro1](https://micro1.ai), a Computer Engineering student at İSTÜN, and a student at 42 Istanbul.
 
-<img src="assets/hd-projects.svg" width="620" alt="projects"/>
-<div align="center"><img src="assets/repos.svg?v=2" width="620" alt="Featured projects"/></div>
+### Projects
 
-<img src="assets/hd-social.svg" width="620" alt="social"/>
-<div align="center"><img src="assets/social.svg" width="620" alt="Social links"/></div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><a href="https://github.com/serhataydilek/mep-research"><img src="assets/mep-research.svg" width="100%" alt="mep-research: a pipe clashes with a duct, then is rerouted over it"></a></p>
+      <p>Routes ducts, pipes and cable trays through building models. It connects all 292 routes in its synthetic benchmark with no conflicts; the previous version left 747. On a real clinic model, duct clashes fell from 768 to 77.<br><br>Python, IFC</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><a href="https://github.com/serhataydilek/construction_video"><img src="assets/video2sfm.svg" width="100%" alt="video2sfm: a drone films a building, which appears as it passes"></a></p>
+      <p>Picks the frames worth keeping from drone and inspection video, so COLMAP can rebuild the scene in 3D. It reports why each frame was kept or rejected.<br><br>Python, OpenCV</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><a href="https://github.com/serhataydilek/xer_parser"><img src="assets/xer_parser.svg" width="100%" alt="xer_parser: a project schedule builds up block by block, with the critical path in red"></a></p>
+      <p>Reads Primavera P6 schedules, works out the critical path, and matches activity names in English or Turkish to building elements.<br><br>Python, no dependencies</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><a href="https://github.com/serhataydilek/kafeproje"><img src="assets/kafeproje.svg" width="100%" alt="kafeproje: a steaming cup of coffee"></a></p>
+      <p>Helps you find, compare and review cafes in Istanbul.<br><br>Flutter, Supabase, Google Maps</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><a href="https://github.com/serhataydilek/videototext"><img src="assets/videototext.svg" width="100%" alt="videototext: sound levels moving above lines of text"></a></p>
+      <p>Turns a YouTube video into a timestamped transcript and summary, on your own machine.<br><br>TypeScript, whisper.cpp</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><a href="https://github.com/serhataydilek/veil"><img src="assets/veil.svg" width="100%" alt="veil: a message bubble that dissolves"></a></p>
+      <p>An early prototype of a private messenger for Android. Encryption isn't in yet.<br><br>Kotlin, Rust</p>
+    </td>
+  </tr>
+</table>
 
-<img src="assets/hd-activity.svg" width="620" alt="activity"/>
-<div align="center"><img src="assets/activity.svg" width="620" alt="Recent public activity"/></div>
+### Open source
 
-<img src="assets/hd-stats.svg" width="620" alt="stats"/>
-<div align="center">
-  <img src="assets/streak.svg" width="620" alt="Contribution streaks"/>
-  <img src="assets/langs.svg" width="620" alt="Top languages"/>
-  <img src="assets/weekday.svg" width="620" alt="Activity by weekday"/>
-  <img src="assets/year.svg" width="620" alt="Year activity"/>
-</div>
+- **[vacanza/holidays](https://github.com/vacanza/holidays/pull/4068)**: added Turkish translations for Kosovo's public holidays.
+- **[AgenticResourceRegistry](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/pull/2181)**: made the command-line server log errors it used to hide when closing its log files.
 
-<p align="center"><sub>☾ <a href="https://www.linkedin.com/in/serhat-aydilek-a50873371">linkedin</a> · <a href="mailto:serhat.aydilek.dev@gmail.com">email</a> · istanbul</sub></p>
+### C, from 42
+
+[push_swap](https://github.com/serhataydilek/push_swap), [ft_printf](https://github.com/serhataydilek/ft_printf) and [get_next_line](https://github.com/serhataydilek/get_next_line)
+
+### Contact
+
+[serhat.aydilek.dev@gmail.com](mailto:serhat.aydilek.dev@gmail.com) or [LinkedIn](https://www.linkedin.com/in/serhat-aydilek-a50873371)
+
+The pipes in the header aren't placed by hand. [`draw_profile.py`](scripts/draw_profile.py) routes them through my name and checks that nothing clashes.
