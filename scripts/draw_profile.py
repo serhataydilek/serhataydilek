@@ -257,10 +257,10 @@ def header():
             s.css.append(f"@keyframes {cls}{{0%,7%,to{{fill:{tone};stroke:{tone}}}2%{{fill:#fff;stroke:#fff}}}}"
                          f"g .{cls}{{animation-name:{cls}}}")
     s.css += [f".s{i}{{animation-delay:{i * .022:.2f}s}}" for i in range(steps)]
-    line = "Construction software, and AI training at micro1"
+    line = "AI trainer at micro1, Computer Engineering student"
     s.text(line, 40, 442, 33, PAPER)
     s.write("header.svg", "The name Serhat built from concrete blocks, with five coloured pipes threading through "
-                          "the letters. Construction software, and AI training at micro1.")
+                          "the letters. AI trainer at micro1, Computer Engineering student.")
 
 
 # ---------------------------------------------------------------- project cards

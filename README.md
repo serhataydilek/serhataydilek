@@ -1,6 +1,6 @@
-<img src="assets/header.svg" width="100%" alt="Serhat, built from white blocks with five coloured pipes threading through the letters. Construction software, and AI training at micro1.">
+<img src="assets/header.svg" width="100%" alt="Serhat, built from white blocks with five coloured pipes threading through the letters. AI trainer at micro1, Computer Engineering student.">
 
-I'm Serhat. I build software for construction: routing pipes through 3D building models, preparing drone footage for 3D reconstruction, and reading project schedules. I'm also an AI trainer at [micro1](https://micro1.ai), a Computer Engineering student at İSTÜN, and a student at 42 Istanbul.
+I'm Serhat, an AI trainer at [micro1](https://micro1.ai). I also study Computer Engineering at İSTÜN and train at 42 Istanbul. On the side I build my own projects, from pipe routing for 3D building models to a cafe finder for Istanbul.
 
 ### Projects
 
